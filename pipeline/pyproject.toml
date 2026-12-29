@@ -1,0 +1,24 @@
+[project]
+name = "lrrk2-structures-table"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [{ name = "Dominika Wojewska" }]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+lrrk2-structures-table = "lrrk2_structures_table:main"
+
+[build-system]
+requires = ["uv_build>=0.12.9,<0.13.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = ["pytest>=9.2.0", "ruff>=0.17.8"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
