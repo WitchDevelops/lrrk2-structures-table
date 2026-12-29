@@ -5,9 +5,7 @@ description = "Add your description here"
 readme = "README.md"
 authors = [{ name = "Dominika Wojewska" }]
 requires-python = ">=3.12"
-dependencies = [
-    "httpx>=0.29.0",
-]
+dependencies = ["httpx>=0.29.0"]
 
 [project.scripts]
 lrrk2-structures-table = "lrrk2_structures_table:main"
@@ -21,6 +19,7 @@ dev = ["pytest>=9.2.0", "ruff>=0.17.8"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]
+ignore = ["E501"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

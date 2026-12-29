@@ -1,0 +1,2032 @@
+[
+  {
+    "rcsb_id": "6VNO_1",
+    "rcsb_polymer_entity": {
+      "pdbx_description": "Leucine-rich repeat serine/threonine-protein kinase 2",
+      "pdbx_mutation": null
+    },
+    "rcsb_entity_source_organism": [
+      {
+        "ncbi_scientific_name": "Homo sapiens"
+      }
+    ],
+    "rcsb_polymer_entity_align": [
+      {
+        "reference_database_accession": "Q5S007",
+        "aligned_regions": [
+          {
+            "entity_beg_seq_id": 1,
+            "ref_beg_seq_id": 1327,
+            "length": 1201
+          }
+        ]
+      }
+    ],
+    "polymer_entity_instances": [
+      {
+        "rcsb_id": "6VNO.A",
+        "rcsb_polymer_instance_feature": [
+          {
+            "type": "CATH",
+            "feature_positions": [
+              {
+                "beg_seq_id": 541,
+                "end_seq_id": 623
+              }
+            ]
+          },
+          {
+            "type": "CATH",
+            "feature_positions": [
+              {
+                "beg_seq_id": 628,
+                "end_seq_id": 816
+              }
+            ]
+          },
+          {
+            "type": "CATH",
+            "feature_positions": [
+              {
+                "beg_seq_id": 817,
+                "end_seq_id": 1182
+              }
+            ]
+          },
+          {
+            "type": "SCOP2B_SUPERFAMILY",
+            "feature_positions": [
+              {
+                "beg_seq_id": 9,
+                "end_seq_id": 185
+              }
+            ]
+          },
+          {
+            "type": "ECOD",
+            "feature_positions": [
+              {
+                "beg_seq_id": 814,
+                "end_seq_id": 1172
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 45,
+                "end_seq_id": 50
+              },
+              {
+                "beg_seq_id": 63,
+                "end_seq_id": 69
+              },
+              {
+                "beg_seq_id": 8,
+                "end_seq_id": 14
+              },
+              {
+                "beg_seq_id": 87,
+                "end_seq_id": 94
+              },
+              {
+                "beg_seq_id": 121,
+                "end_seq_id": 126
+              },
+              {
+                "beg_seq_id": 158,
+                "end_seq_id": 161
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 221,
+                "end_seq_id": 222
+              },
+              {
+                "beg_seq_id": 271,
+                "end_seq_id": 272
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 300,
+                "end_seq_id": 301
+              },
+              {
+                "beg_seq_id": 340,
+                "end_seq_id": 341
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 406,
+                "end_seq_id": 407
+              },
+              {
+                "beg_seq_id": 411,
+                "end_seq_id": 417
+              },
+              {
+                "beg_seq_id": 420,
+                "end_seq_id": 427
+              },
+              {
+                "beg_seq_id": 435,
+                "end_seq_id": 442
+              },
+              {
+                "beg_seq_id": 364,
+                "end_seq_id": 371
+              },
+              {
+                "beg_seq_id": 483,
+                "end_seq_id": 488
+              },
+              {
+                "beg_seq_id": 497,
+                "end_seq_id": 500
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 514,
+                "end_seq_id": 515
+              },
+              {
+                "beg_seq_id": 523,
+                "end_seq_id": 524
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 558,
+                "end_seq_id": 562
+              },
+              {
+                "beg_seq_id": 565,
+                "end_seq_id": 572
+              },
+              {
+                "beg_seq_id": 575,
+                "end_seq_id": 581
+              },
+              {
+                "beg_seq_id": 618,
+                "end_seq_id": 622
+              },
+              {
+                "beg_seq_id": 609,
+                "end_seq_id": 613
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 627,
+                "end_seq_id": 628
+              },
+              {
+                "beg_seq_id": 674,
+                "end_seq_id": 676
+              },
+              {
+                "beg_seq_id": 687,
+                "end_seq_id": 689
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 814,
+                "end_seq_id": 819
+              },
+              {
+                "beg_seq_id": 1165,
+                "end_seq_id": 1171
+              },
+              {
+                "beg_seq_id": 1142,
+                "end_seq_id": 1149
+              },
+              {
+                "beg_seq_id": 1128,
+                "end_seq_id": 1136
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 829,
+                "end_seq_id": 831
+              },
+              {
+                "beg_seq_id": 840,
+                "end_seq_id": 843
+              },
+              {
+                "beg_seq_id": 851,
+                "end_seq_id": 857
+              },
+              {
+                "beg_seq_id": 862,
+                "end_seq_id": 869
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 873,
+                "end_seq_id": 881
+              },
+              {
+                "beg_seq_id": 886,
+                "end_seq_id": 893
+              },
+              {
+                "beg_seq_id": 898,
+                "end_seq_id": 902
+              },
+              {
+                "beg_seq_id": 909,
+                "end_seq_id": 911
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 919,
+                "end_seq_id": 923
+              },
+              {
+                "beg_seq_id": 936,
+                "end_seq_id": 941
+              },
+              {
+                "beg_seq_id": 945,
+                "end_seq_id": 950
+              },
+              {
+                "beg_seq_id": 963,
+                "end_seq_id": 966
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 974,
+                "end_seq_id": 978
+              },
+              {
+                "beg_seq_id": 989,
+                "end_seq_id": 993
+              },
+              {
+                "beg_seq_id": 996,
+                "end_seq_id": 1000
+              },
+              {
+                "beg_seq_id": 1010,
+                "end_seq_id": 1011
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1028,
+                "end_seq_id": 1033
+              },
+              {
+                "beg_seq_id": 1037,
+                "end_seq_id": 1041
+              },
+              {
+                "beg_seq_id": 1046,
+                "end_seq_id": 1050
+              },
+              {
+                "beg_seq_id": 1057,
+                "end_seq_id": 1062
+              }
+            ]
+          },
+          {
+            "type": "SHEET",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1088,
+                "end_seq_id": 1093
+              },
+              {
+                "beg_seq_id": 1098,
+                "end_seq_id": 1103
+              },
+              {
+                "beg_seq_id": 1107,
+                "end_seq_id": 1112
+              },
+              {
+                "beg_seq_id": 1118,
+                "end_seq_id": 1123
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 20,
+                "end_seq_id": 29
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 74,
+                "end_seq_id": 79
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 98,
+                "end_seq_id": 105
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 105,
+                "end_seq_id": 117
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 127,
+                "end_seq_id": 131
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 132,
+                "end_seq_id": 147
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 168,
+                "end_seq_id": 193
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 202,
+                "end_seq_id": 214
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 224,
+                "end_seq_id": 232
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 241,
+                "end_seq_id": 253
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 273,
+                "end_seq_id": 287
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 302,
+                "end_seq_id": 313
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 316,
+                "end_seq_id": 330
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 360,
+                "end_seq_id": 362
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 377,
+                "end_seq_id": 387
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 444,
+                "end_seq_id": 466
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 501,
+                "end_seq_id": 511
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 525,
+                "end_seq_id": 529
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 539,
+                "end_seq_id": 543
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 554,
+                "end_seq_id": 556
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 588,
+                "end_seq_id": 599
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 629,
+                "end_seq_id": 636
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 641,
+                "end_seq_id": 662
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 670,
+                "end_seq_id": 672
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 716,
+                "end_seq_id": 720
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 725,
+                "end_seq_id": 742
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 745,
+                "end_seq_id": 751
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 753,
+                "end_seq_id": 764
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 780,
+                "end_seq_id": 789
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 798,
+                "end_seq_id": 807
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 808,
+                "end_seq_id": 813
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 952,
+                "end_seq_id": 956
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1013,
+                "end_seq_id": 1018
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1020,
+                "end_seq_id": 1025
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1063,
+                "end_seq_id": 1070
+              }
+            ]
+          },
+          {
+            "type": "HELIX_P",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1173,
+                "end_seq_id": 1199
+              }
+            ]
+          },
+          {
+            "type": "UNASSIGNED_SEC_STRUCT",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1,
+                "end_seq_id": 7
+              },
+              {
+                "beg_seq_id": 15,
+                "end_seq_id": 19
+              },
+              {
+                "beg_seq_id": 30,
+                "end_seq_id": 44
+              },
+              {
+                "beg_seq_id": 51,
+                "end_seq_id": 62
+              },
+              {
+                "beg_seq_id": 70,
+                "end_seq_id": 73
+              },
+              {
+                "beg_seq_id": 80,
+                "end_seq_id": 86
+              },
+              {
+                "beg_seq_id": 95,
+                "end_seq_id": 97
+              },
+              {
+                "beg_seq_id": 118,
+                "end_seq_id": 120
+              },
+              {
+                "beg_seq_id": 148,
+                "end_seq_id": 157
+              },
+              {
+                "beg_seq_id": 162,
+                "end_seq_id": 167
+              },
+              {
+                "beg_seq_id": 194,
+                "end_seq_id": 201
+              },
+              {
+                "beg_seq_id": 215,
+                "end_seq_id": 220
+              },
+              {
+                "beg_seq_id": 223,
+                "end_seq_id": 223
+              },
+              {
+                "beg_seq_id": 233,
+                "end_seq_id": 240
+              },
+              {
+                "beg_seq_id": 254,
+                "end_seq_id": 270
+              },
+              {
+                "beg_seq_id": 288,
+                "end_seq_id": 299
+              },
+              {
+                "beg_seq_id": 314,
+                "end_seq_id": 315
+              },
+              {
+                "beg_seq_id": 331,
+                "end_seq_id": 339
+              },
+              {
+                "beg_seq_id": 342,
+                "end_seq_id": 359
+              },
+              {
+                "beg_seq_id": 363,
+                "end_seq_id": 363
+              },
+              {
+                "beg_seq_id": 372,
+                "end_seq_id": 376
+              },
+              {
+                "beg_seq_id": 388,
+                "end_seq_id": 405
+              },
+              {
+                "beg_seq_id": 408,
+                "end_seq_id": 410
+              },
+              {
+                "beg_seq_id": 418,
+                "end_seq_id": 419
+              },
+              {
+                "beg_seq_id": 428,
+                "end_seq_id": 434
+              },
+              {
+                "beg_seq_id": 443,
+                "end_seq_id": 443
+              },
+              {
+                "beg_seq_id": 467,
+                "end_seq_id": 482
+              },
+              {
+                "beg_seq_id": 489,
+                "end_seq_id": 496
+              },
+              {
+                "beg_seq_id": 512,
+                "end_seq_id": 513
+              },
+              {
+                "beg_seq_id": 516,
+                "end_seq_id": 522
+              },
+              {
+                "beg_seq_id": 530,
+                "end_seq_id": 538
+              },
+              {
+                "beg_seq_id": 544,
+                "end_seq_id": 553
+              },
+              {
+                "beg_seq_id": 557,
+                "end_seq_id": 557
+              },
+              {
+                "beg_seq_id": 563,
+                "end_seq_id": 564
+              },
+              {
+                "beg_seq_id": 573,
+                "end_seq_id": 574
+              },
+              {
+                "beg_seq_id": 582,
+                "end_seq_id": 587
+              },
+              {
+                "beg_seq_id": 600,
+                "end_seq_id": 608
+              },
+              {
+                "beg_seq_id": 614,
+                "end_seq_id": 617
+              },
+              {
+                "beg_seq_id": 623,
+                "end_seq_id": 626
+              },
+              {
+                "beg_seq_id": 637,
+                "end_seq_id": 640
+              },
+              {
+                "beg_seq_id": 663,
+                "end_seq_id": 669
+              },
+              {
+                "beg_seq_id": 673,
+                "end_seq_id": 673
+              },
+              {
+                "beg_seq_id": 677,
+                "end_seq_id": 686
+              },
+              {
+                "beg_seq_id": 690,
+                "end_seq_id": 715
+              },
+              {
+                "beg_seq_id": 721,
+                "end_seq_id": 724
+              },
+              {
+                "beg_seq_id": 743,
+                "end_seq_id": 744
+              },
+              {
+                "beg_seq_id": 752,
+                "end_seq_id": 752
+              },
+              {
+                "beg_seq_id": 765,
+                "end_seq_id": 779
+              },
+              {
+                "beg_seq_id": 790,
+                "end_seq_id": 797
+              },
+              {
+                "beg_seq_id": 820,
+                "end_seq_id": 828
+              },
+              {
+                "beg_seq_id": 832,
+                "end_seq_id": 839
+              },
+              {
+                "beg_seq_id": 844,
+                "end_seq_id": 850
+              },
+              {
+                "beg_seq_id": 858,
+                "end_seq_id": 861
+              },
+              {
+                "beg_seq_id": 870,
+                "end_seq_id": 872
+              },
+              {
+                "beg_seq_id": 882,
+                "end_seq_id": 885
+              },
+              {
+                "beg_seq_id": 894,
+                "end_seq_id": 897
+              },
+              {
+                "beg_seq_id": 903,
+                "end_seq_id": 908
+              },
+              {
+                "beg_seq_id": 912,
+                "end_seq_id": 918
+              },
+              {
+                "beg_seq_id": 924,
+                "end_seq_id": 935
+              },
+              {
+                "beg_seq_id": 942,
+                "end_seq_id": 944
+              },
+              {
+                "beg_seq_id": 951,
+                "end_seq_id": 951
+              },
+              {
+                "beg_seq_id": 957,
+                "end_seq_id": 962
+              },
+              {
+                "beg_seq_id": 967,
+                "end_seq_id": 973
+              },
+              {
+                "beg_seq_id": 979,
+                "end_seq_id": 988
+              },
+              {
+                "beg_seq_id": 994,
+                "end_seq_id": 995
+              },
+              {
+                "beg_seq_id": 1001,
+                "end_seq_id": 1009
+              },
+              {
+                "beg_seq_id": 1012,
+                "end_seq_id": 1012
+              },
+              {
+                "beg_seq_id": 1019,
+                "end_seq_id": 1019
+              },
+              {
+                "beg_seq_id": 1026,
+                "end_seq_id": 1027
+              },
+              {
+                "beg_seq_id": 1034,
+                "end_seq_id": 1036
+              },
+              {
+                "beg_seq_id": 1042,
+                "end_seq_id": 1045
+              },
+              {
+                "beg_seq_id": 1051,
+                "end_seq_id": 1056
+              },
+              {
+                "beg_seq_id": 1071,
+                "end_seq_id": 1087
+              },
+              {
+                "beg_seq_id": 1094,
+                "end_seq_id": 1097
+              },
+              {
+                "beg_seq_id": 1104,
+                "end_seq_id": 1106
+              },
+              {
+                "beg_seq_id": 1113,
+                "end_seq_id": 1117
+              },
+              {
+                "beg_seq_id": 1124,
+                "end_seq_id": 1127
+              },
+              {
+                "beg_seq_id": 1137,
+                "end_seq_id": 1141
+              },
+              {
+                "beg_seq_id": 1150,
+                "end_seq_id": 1164
+              },
+              {
+                "beg_seq_id": 1172,
+                "end_seq_id": 1172
+              },
+              {
+                "beg_seq_id": 1200,
+                "end_seq_id": 1201
+              }
+            ]
+          },
+          {
+            "type": "BINDING_SITE",
+            "feature_positions": [
+              {
+                "beg_seq_id": 17,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 18,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 19,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 20,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 21,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 22,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 23,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 127,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 129,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 163,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 164,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 165,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "BINDING_SITE",
+            "feature_positions": [
+              {
+                "beg_seq_id": 22,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "LIGAND_INTERACTION",
+            "feature_positions": [
+              {
+                "beg_seq_id": 164,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 20,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 19,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 18,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 163,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 22,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 21,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 129,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 23,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 127,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 165,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 17,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "LIGAND_INTERACTION",
+            "feature_positions": [
+              {
+                "beg_seq_id": 22,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 70,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "LIGAND_METAL_COORDINATION_LINKAGE",
+            "feature_positions": [
+              {
+                "beg_seq_id": 22,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "UNOBSERVED_RESIDUE_XYZ",
+            "feature_positions": [
+              {
+                "beg_seq_id": 1,
+                "end_seq_id": 3
+              },
+              {
+                "beg_seq_id": 30,
+                "end_seq_id": 43
+              },
+              {
+                "beg_seq_id": 53,
+                "end_seq_id": 61
+              },
+              {
+                "beg_seq_id": 81,
+                "end_seq_id": 85
+              },
+              {
+                "beg_seq_id": 261,
+                "end_seq_id": 262
+              },
+              {
+                "beg_seq_id": 288,
+                "end_seq_id": 297
+              },
+              {
+                "beg_seq_id": 395,
+                "end_seq_id": 400
+              },
+              {
+                "beg_seq_id": 471,
+                "end_seq_id": 480
+              },
+              {
+                "beg_seq_id": 694,
+                "end_seq_id": 709
+              },
+              {
+                "beg_seq_id": 835,
+                "end_seq_id": 838
+              },
+              {
+                "beg_seq_id": 925,
+                "end_seq_id": 934
+              },
+              {
+                "beg_seq_id": 981,
+                "end_seq_id": 986
+              },
+              {
+                "beg_seq_id": 1072,
+                "end_seq_id": 1081
+              },
+              {
+                "beg_seq_id": 1152,
+                "end_seq_id": 1161
+              },
+              {
+                "beg_seq_id": 1200,
+                "end_seq_id": 1201
+              }
+            ]
+          },
+          {
+            "type": "UNOBSERVED_ATOM_XYZ",
+            "feature_positions": [
+              {
+                "beg_seq_id": 184,
+                "end_seq_id": 193
+              },
+              {
+                "beg_seq_id": 195,
+                "end_seq_id": 198
+              },
+              {
+                "beg_seq_id": 214,
+                "end_seq_id": 241
+              }
+            ]
+          },
+          {
+            "type": "ANGLE_OUTLIERS",
+            "feature_positions": [
+              {
+                "beg_seq_id": 4,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 50,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 119,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 153,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 198,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 216,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 219,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 257,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 273,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 315,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 337,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 340,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 343,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 351,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 356,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 371,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 374,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 390,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 402,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 408,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 432,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 436,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 441,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 466,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 516,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 519,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 530,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 538,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 554,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 603,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 636,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 670,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 680,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 712,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 753,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 766,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 768,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 776,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 792,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 796,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 820,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 881,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 960,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 972,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1174,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "CLASHES",
+            "feature_positions": [
+              {
+                "beg_seq_id": 10,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 50,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 72,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 76,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 79,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 94,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 106,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 128,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 155,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 163,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 166,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 181,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 189,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 193,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 209,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 243,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 256,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 258,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 266,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 345,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 350,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 357,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 408,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 488,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 586,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 610,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 615,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 636,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 677,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 711,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 713,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 717,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 757,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 779,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1007,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1051,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1058,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1062,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1082,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1093,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1096,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1103,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1163,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1172,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1174,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "Q_SCORE",
+            "feature_positions": [
+              {
+                "beg_seq_id": 4,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 12,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 28,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 48,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 62,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 80,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 86,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 113,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 124,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 133,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 145,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 162,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 170,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 185,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 228,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 236,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 247,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 264,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 277,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 298,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 305,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 315,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 332,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 345,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 374,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 386,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 390,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 437,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 439,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 445,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 491,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 494,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 498,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 506,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 515,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 531,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 587,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 595,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 598,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 609,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 619,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 638,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 650,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 660,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 669,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 679,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 684,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 714,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 735,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 740,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 751,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 753,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 762,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 770,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 808,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 811,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 824,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 844,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 899,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 915,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 946,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 959,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 992,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 997,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1012,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1021,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1041,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1053,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1071,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1087,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1188,
+                "end_seq_id": null
+              },
+              {
+                "beg_seq_id": 1199,
+                "end_seq_id": null
+              }
+            ]
+          },
+          {
+            "type": "ASA",
+            "feature_positions": [
+              {
+                "beg_seq_id": 4,
+                "end_seq_id": 29
+              },
+              {
+                "beg_seq_id": 44,
+                "end_seq_id": 52
+              },
+              {
+                "beg_seq_id": 62,
+                "end_seq_id": 80
+              },
+              {
+                "beg_seq_id": 86,
+                "end_seq_id": 260
+              },
+              {
+                "beg_seq_id": 263,
+                "end_seq_id": 287
+              },
+              {
+                "beg_seq_id": 298,
+                "end_seq_id": 394
+              },
+              {
+                "beg_seq_id": 401,
+                "end_seq_id": 470
+              },
+              {
+                "beg_seq_id": 481,
+                "end_seq_id": 693
+              },
+              {
+                "beg_seq_id": 710,
+                "end_seq_id": 834
+              },
+              {
+                "beg_seq_id": 839,
+                "end_seq_id": 924
+              },
+              {
+                "beg_seq_id": 935,
+                "end_seq_id": 980
+              },
+              {
+                "beg_seq_id": 987,
+                "end_seq_id": 1071
+              },
+              {
+                "beg_seq_id": 1082,
+                "end_seq_id": 1151
+              },
+              {
+                "beg_seq_id": 1162,
+                "end_seq_id": 1199
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "entry": {
+      "rcsb_id": "6VNO",
+      "struct": {
+        "title": "Cryo-EM structure of the C-terminal half of the Parkinson's Disease-linked protein Leucine Rich Repeat Kinase 2 (LRRK2)"
+      },
+      "exptl": [
+        {
+          "method": "ELECTRON MICROSCOPY"
+        }
+      ],
+      "rcsb_entry_info": {
+        "resolution_combined": [
+          3.5
+        ]
+      },
+      "rcsb_accession_info": {
+        "deposit_date": "2020-01-29T00:00:00Z",
+        "initial_release_date": "2020-08-26T00:00:00Z"
+      },
+      "rcsb_primary_citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      },
+      "nonpolymer_entities": [
+        {
+          "pdbx_entity_nonpoly": {
+            "comp_id": "MG",
+            "name": "MAGNESIUM ION"
+          }
+        },
+        {
+          "pdbx_entity_nonpoly": {
+            "comp_id": "GDP",
+            "name": "GUANOSINE-5'-DIPHOSPHATE"
+          }
+        }
+      ],
+      "polymer_entities": [
+        {
+          "rcsb_id": "6VNO_1",
+          "rcsb_polymer_entity": {
+            "pdbx_description": "Leucine-rich repeat serine/threonine-protein kinase 2"
+          }
+        }
+      ]
+    }
+  }
+]
