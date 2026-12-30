@@ -5,7 +5,7 @@ export function App() {
   return (
     <div className="flex min-h-svh p-6">
       <div className="flex min-w-0 flex-col gap-4 text-sm leading-loose">
-        <DataTable data={data.rows} />
+        <DataTable data={data.rows} retrieved={data.retrieved} />
       </div>
     </div>
   )
