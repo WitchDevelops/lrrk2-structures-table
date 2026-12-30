@@ -15,6 +15,7 @@ import { columns, type Structure } from "./Columns"
 import { features } from "./DataTableFeatures"
 import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuTrigger } from "./components/ui/dropdown-menu"
 import { Button } from "@/components/ui/button"
+import { DomainMap } from "./DomainMap"
 
 type DataTableProps = {
     data: Structure[]
@@ -37,9 +38,17 @@ export function DataTable({ data }: DataTableProps) {
         defaultColumn: { enableSorting: false },
     })
 
+    const domainsColumn = table.getColumn("domains")
+
     return (
         <>
-            <div className="min-w-max">
+            <DomainMap
+                selected={(domainsColumn?.getFilterValue() as string[] | undefined) ?? []}
+                onChange={(domains) => domainsColumn?.setFilterValue(domains)}
+            />
+
+            <div className="min-w-max ml-auto">
+
                 <DropdownMenu>
                     <DropdownMenuTrigger render={<Button variant="outline" />}>
                         Columns

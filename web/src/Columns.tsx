@@ -14,7 +14,7 @@ const METHOD_LABELS: Record<string, string> = {
 
 const DOMAIN_ORDER = ["ARM", "ANK", "LRR", "ROC", "COR-A", "COR-B", "KIN", "WD40"]
 
-const DOMAIN_COLORS: Record<string, string> = {
+export const DOMAIN_COLORS: Record<string, string> = {
     ARM: "bg-sky-900",
     ANK: "bg-blue-700",
     LRR: "bg-sky-700",
@@ -49,6 +49,7 @@ export const columns = columnHelper.columns([
         enableSorting: true,
         sortFn: "basic",
         sortUndefined: "last",
+        filterFn: (row, _columnId, selected: string[]) => selected.every((domain) => row.original.domains.includes(domain)),
     }),
     columnHelper.accessor("construct_range", { header: "Construct" }),
     columnHelper.accessor("method", { header: "Method", cell: ({ getValue }) => METHOD_LABELS[getValue()] ?? getValue() }),
