@@ -1,0 +1,2743 @@
+{
+  "retrieved": "2026-12-30",
+  "domain_source": "InterPro release 111.0, accessed 2026-12-30",
+  "rows": [
+    {
+      "pdb_id": "2ZEJ",
+      "entity_id": "2ZEJ_1",
+      "chain_used": "2ZEJ.B",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1333-1516",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 2.0,
+      "release_year": "2008",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deng, J.",
+      "citation": {
+        "rcsb_authors": [
+          "Deng, J.",
+          "Lewis, P.A.",
+          "Greggio, E.",
+          "Sluch, E.",
+          "Beilina, A.",
+          "Cookson, M.R."
+        ],
+        "title": "Structure of the ROC domain from the Parkinson's disease-associated leucine-rich repeat kinase 2 reveals a dimeric GTPase",
+        "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+        "journal_volume": "105",
+        "page_first": "1499",
+        "page_last": "1504",
+        "year": 2008,
+        "pdbx_database_id_DOI": "10.1073/pnas.0709098105",
+        "pdbx_database_id_PubMed": 18230735
+      }
+    },
+    {
+      "pdb_id": "3D6T",
+      "entity_id": "3D6T_1",
+      "chain_used": "3D6T.A",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1335-1505",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 2.43,
+      "release_year": "2008",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deng, J.",
+      "citation": {
+        "rcsb_authors": [
+          "Deng, J.",
+          "Lewis, P.A.",
+          "Greggio, E.",
+          "Sluch, E.",
+          "Beilina, A.",
+          "Cookson, M.R."
+        ],
+        "title": "Structure of the ROC domain from the Parkinson's disease-associated leucine-rich repeat kinase 2 reveals a dimeric GTPase",
+        "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+        "journal_volume": "105",
+        "page_first": "1499",
+        "page_last": "1504",
+        "year": 2008,
+        "pdbx_database_id_DOI": "10.1073/pnas.0709098105",
+        "pdbx_database_id_PubMed": 18230735
+      }
+    },
+    {
+      "pdb_id": "5MY9",
+      "entity_id": "5MY9_2",
+      "chain_used": "5MY9.B",
+      "domains": [],
+      "construct_range": "929-941",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.327,
+      "release_year": "2017",
+      "ligands": [
+        "CL",
+        "CA"
+      ],
+      "partners": [
+        "14-3-3 protein sigma"
+      ],
+      "mutations": null,
+      "first_author": "Stevers, L.M.",
+      "citation": {
+        "rcsb_authors": [
+          "Stevers, L.M.",
+          "de Vries, R.M.",
+          "Doveston, R.G.",
+          "Milroy, L.G.",
+          "Brunsveld, L.",
+          "Ottmann, C."
+        ],
+        "title": "Structural interface between LRRK2 and 14-3-3 protein.",
+        "rcsb_journal_abbrev": "Biochem J",
+        "journal_volume": "474",
+        "page_first": "1273",
+        "page_last": "1287",
+        "year": 2017,
+        "pdbx_database_id_DOI": "10.1042/BCJ20161078",
+        "pdbx_database_id_PubMed": 28202711
+      }
+    },
+    {
+      "pdb_id": "5MYC",
+      "entity_id": "5MYC_2",
+      "chain_used": "5MYC.B",
+      "domains": [],
+      "construct_range": "904-941",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.459,
+      "release_year": "2017",
+      "ligands": [
+        "CA",
+        "CL",
+        "NA"
+      ],
+      "partners": [
+        "14-3-3 protein sigma"
+      ],
+      "mutations": null,
+      "first_author": "Stevers, L.M.",
+      "citation": {
+        "rcsb_authors": [
+          "Stevers, L.M.",
+          "de Vries, R.M.",
+          "Doveston, R.G.",
+          "Milroy, L.G.",
+          "Brunsveld, L.",
+          "Ottmann, C."
+        ],
+        "title": "Structural interface between LRRK2 and 14-3-3 protein.",
+        "rcsb_journal_abbrev": "Biochem J",
+        "journal_volume": "474",
+        "page_first": "1273",
+        "page_last": "1287",
+        "year": 2017,
+        "pdbx_database_id_DOI": "10.1042/BCJ20161078",
+        "pdbx_database_id_PubMed": 28202711
+      }
+    },
+    {
+      "pdb_id": "6DLO",
+      "entity_id": "6DLO_1",
+      "chain_used": "6DLO.B",
+      "domains": [
+        "WD40"
+      ],
+      "construct_range": "2142-2527",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 2.7,
+      "release_year": "2019",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhang, P.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhang, P.",
+          "Fan, Y.",
+          "Ru, H.",
+          "Wang, L.",
+          "Magupalli, V.G.",
+          "Taylor, S.S.",
+          "Alessi, D.R.",
+          "Wu, H."
+        ],
+        "title": "Crystal structure of the WD40 domain dimer of LRRK2.",
+        "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+        "journal_volume": "116",
+        "page_first": "1579",
+        "page_last": "1584",
+        "year": 2019,
+        "pdbx_database_id_DOI": "10.1073/pnas.1817889116",
+        "pdbx_database_id_PubMed": 30635421
+      }
+    },
+    {
+      "pdb_id": "6DLP",
+      "entity_id": "6DLP_1",
+      "chain_used": "6DLP.B",
+      "domains": [
+        "WD40"
+      ],
+      "construct_range": "2142-2527",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 4.0,
+      "release_year": "2019",
+      "ligands": [
+        "PT"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhang, P.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhang, P.",
+          "Fan, Y.",
+          "Ru, H.",
+          "Wang, L.",
+          "Magupalli, V.G.",
+          "Taylor, S.S.",
+          "Alessi, D.R.",
+          "Wu, H."
+        ],
+        "title": "Crystal structure of the WD40 domain dimer of LRRK2.",
+        "rcsb_journal_abbrev": "Proc Natl Acad Sci U S A",
+        "journal_volume": "116",
+        "page_first": "1579",
+        "page_last": "1584",
+        "year": 2019,
+        "pdbx_database_id_DOI": "10.1073/pnas.1817889116",
+        "pdbx_database_id_PubMed": 30635421
+      }
+    },
+    {
+      "pdb_id": "6OJE",
+      "entity_id": "6OJE_1",
+      "chain_used": "6OJE.B",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1329-1520",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.95,
+      "release_year": "2020",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Park, Y.",
+      "citation": {
+        "rcsb_authors": [
+          "Park, Y.",
+          "Wu, C.",
+          "Tennessen, K.",
+          "Wan, L.",
+          "Hoang, N.C.",
+          "Hoang, C.W.",
+          "Liao, J.",
+          "Hoang, Q.Q."
+        ],
+        "title": "Structural and biochemical basis of ROC-dependent activation of LRRK2",
+        "rcsb_journal_abbrev": "PNAS Nexus",
+        "journal_volume": null,
+        "page_first": null,
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1093/pnasnexus/pgag112",
+        "pdbx_database_id_PubMed": null
+      }
+    },
+    {
+      "pdb_id": "6OJF",
+      "entity_id": "6OJF_1",
+      "chain_used": "6OJF.A",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1329-1520",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.6,
+      "release_year": "2020",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "K1460A, K1463A",
+      "first_author": "Park, Y.",
+      "citation": {
+        "rcsb_authors": [
+          "Park, Y.",
+          "Wu, C.",
+          "Tennessen, K.",
+          "Wan, L.",
+          "Hoang, N.C.",
+          "Hoang, C.W.",
+          "Liao, J.",
+          "Hoang, Q.Q."
+        ],
+        "title": "Structural and biochemical basis of ROC-dependent activation of LRRK2",
+        "rcsb_journal_abbrev": "PNAS Nexus",
+        "journal_volume": null,
+        "page_first": null,
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1093/pnasnexus/pgag112",
+        "pdbx_database_id_PubMed": null
+      }
+    },
+    {
+      "pdb_id": "6VNO",
+      "entity_id": "6VNO_1",
+      "chain_used": "6VNO.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2020",
+      "ligands": [
+        "GDP",
+        "MG"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6VP6",
+      "entity_id": "6VP6_1",
+      "chain_used": "6VP6.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.47,
+      "release_year": "2020",
+      "ligands": [
+        "GDP",
+        "MG"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6VP7",
+      "entity_id": "6VP7_1",
+      "chain_used": "6VP7.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2020",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6VP8",
+      "entity_id": "6VP8_1",
+      "chain_used": "6VP8.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1330-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2020",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6VP8",
+      "entity_id": "6VP8_2",
+      "chain_used": "6VP8.B",
+      "domains": [
+        "COR-B"
+      ],
+      "construct_range": "1670-1950",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2020",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6VP8",
+      "entity_id": "6VP8_3",
+      "chain_used": "6VP8.C",
+      "domains": [
+        "WD40"
+      ],
+      "construct_range": "2140-2498",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2020",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Deniston, C.K.",
+      "citation": {
+        "rcsb_authors": [
+          "Deniston, C.K.",
+          "Salogiannis, J.",
+          "Mathea, S.",
+          "Snead, D.M.",
+          "Lahiri, I.",
+          "Matyszewski, M.",
+          "Donosa, O.",
+          "Watanabe, R.",
+          "Bohning, J.",
+          "Shiau, A.K.",
+          "Knapp, S.",
+          "Villa, E.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "Structure of LRRK2 in Parkinson's disease and model for microtubule interaction.",
+        "rcsb_journal_abbrev": "Nature",
+        "journal_volume": "588",
+        "page_first": "344",
+        "page_last": "349",
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1038/s41586-020-2673-2",
+        "pdbx_database_id_PubMed": 32814344
+      }
+    },
+    {
+      "pdb_id": "6XAF",
+      "entity_id": "6XAF_1",
+      "chain_used": "6XAF.B",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1329-1520",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 1.968,
+      "release_year": "2021",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "R1398H, K1460A, K1463A",
+      "first_author": "Wu, C.X.",
+      "citation": {
+        "rcsb_authors": [
+          "Wu, C.X.",
+          "Liao, J.",
+          "Park, Y.",
+          "Hoang, N.C.",
+          "Engel, V.A.",
+          "Sanishvili, R.",
+          "Takagi, Y.",
+          "Johnson, S.M.",
+          "Wang, M.",
+          "Federici, M.",
+          "Nichols, R.J.",
+          "Cookson, M.R.",
+          "Hoang, Q.Q."
+        ],
+        "title": "Structural basis for conformational plasticity in the GTPase domain of the Parkinson's disease-associated protein LRRK2",
+        "rcsb_journal_abbrev": "To be published",
+        "journal_volume": null,
+        "page_first": null,
+        "page_last": null,
+        "year": null,
+        "pdbx_database_id_DOI": null,
+        "pdbx_database_id_PubMed": null
+      }
+    },
+    {
+      "pdb_id": "6XR4",
+      "entity_id": "6XR4_1",
+      "chain_used": "6XR4.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 14.0,
+      "release_year": "2020",
+      "ligands": [],
+      "partners": [],
+      "mutations": "I2020T",
+      "first_author": "Watanabe, R.",
+      "citation": {
+        "rcsb_authors": [
+          "Watanabe, R.",
+          "Buschauer, R.",
+          "Bohning, J.",
+          "Audagnotto, M.",
+          "Lasker, K.",
+          "Lu, T.W.",
+          "Boassa, D.",
+          "Taylor, S.",
+          "Villa, E."
+        ],
+        "title": "The In Situ Structure of Parkinson's Disease-Linked LRRK2.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "182",
+        "page_first": "1508",
+        "page_last": null,
+        "year": 2020,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2020.08.004",
+        "pdbx_database_id_PubMed": 32783917
+      }
+    },
+    {
+      "pdb_id": "7LHT",
+      "entity_id": "7LHT_1",
+      "chain_used": "7LHT.B",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.5,
+      "release_year": "2021",
+      "ligands": [
+        "GDP",
+        "ATP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Myasnikov, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Myasnikov, A.",
+          "Zhu, H.",
+          "Hixson, P.",
+          "Xie, B.",
+          "Yu, K.",
+          "Pitre, A.",
+          "Peng, J.",
+          "Sun, J."
+        ],
+        "title": "Structural analysis of the full-length human LRRK2.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "184",
+        "page_first": "3519",
+        "page_last": null,
+        "year": 2021,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2021.05.004",
+        "pdbx_database_id_PubMed": 34107286
+      }
+    },
+    {
+      "pdb_id": "7LHW",
+      "entity_id": "7LHW_1",
+      "chain_used": "7LHW.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.7,
+      "release_year": "2021",
+      "ligands": [
+        "ATP",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Myasnikov, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Myasnikov, A.",
+          "Zhu, H.",
+          "Hixson, P.",
+          "Xie, B.",
+          "Yu, K.",
+          "Pitre, A.",
+          "Peng, J.",
+          "Sun, J."
+        ],
+        "title": "Structural analysis of the full-length human LRRK2.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "184",
+        "page_first": "3519",
+        "page_last": null,
+        "year": 2021,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2021.05.004",
+        "pdbx_database_id_PubMed": 34107286
+      }
+    },
+    {
+      "pdb_id": "7LI3",
+      "entity_id": "7LI3_1",
+      "chain_used": "7LI3.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.8,
+      "release_year": "2021",
+      "ligands": [
+        "ATP",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "G2019S variant",
+      "first_author": "Myasnikov, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Myasnikov, A.",
+          "Zhu, H.",
+          "Hixson, P.",
+          "Xie, B.",
+          "Yu, K.",
+          "Pitre, A.",
+          "Peng, J.",
+          "Sun, J."
+        ],
+        "title": "Structural analysis of the full-length human LRRK2.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "184",
+        "page_first": "3519",
+        "page_last": null,
+        "year": 2021,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2021.05.004",
+        "pdbx_database_id_PubMed": 34107286
+      }
+    },
+    {
+      "pdb_id": "7LI4",
+      "entity_id": "7LI4_1",
+      "chain_used": "7LI4.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.1,
+      "release_year": "2021",
+      "ligands": [
+        "ATP",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Myasnikov, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Myasnikov, A.",
+          "Zhu, H.",
+          "Hixson, P.",
+          "Xie, B.",
+          "Yu, K.",
+          "Pitre, A.",
+          "Peng, J.",
+          "Sun, J."
+        ],
+        "title": "Structural analysis of the full-length human LRRK2.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "184",
+        "page_first": "3519",
+        "page_last": null,
+        "year": 2021,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2021.05.004",
+        "pdbx_database_id_PubMed": 34107286
+      }
+    },
+    {
+      "pdb_id": "7THY",
+      "entity_id": "7THY_1",
+      "chain_used": "7THY.A",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1332-1525",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 5.2,
+      "release_year": "2022",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Snead, D.M.",
+      "citation": {
+        "rcsb_authors": [
+          "Snead, D.M.",
+          "Matyszewski, M.",
+          "Dickey, A.M.",
+          "Lin, Y.X.",
+          "Leschziner, A.E.",
+          "Reck-Peterson, S.L."
+        ],
+        "title": "Structural basis for Parkinson's disease-linked LRRK2's binding to microtubules.",
+        "rcsb_journal_abbrev": "Nat Struct Mol Biol",
+        "journal_volume": "29",
+        "page_first": "1196",
+        "page_last": "1207",
+        "year": 2022,
+        "pdbx_database_id_DOI": "10.1038/s41594-022-00863-y",
+        "pdbx_database_id_PubMed": 36510024
+      }
+    },
+    {
+      "pdb_id": "7THZ",
+      "entity_id": "7THZ_1",
+      "chain_used": "7THZ.A",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1332-1525",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 5.0,
+      "release_year": "2022",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Snead, D.M.",
+      "citation": {
+        "rcsb_authors": [
+          "Snead, D.M.",
+          "Matyszewski, M.",
+          "Dickey, A.M.",
+          "Lin, Y.X.",
+          "Leschziner, A.E.",
+          "Reck-Peterson, S.L."
+        ],
+        "title": "Structural basis for Parkinson's disease-linked LRRK2's binding to microtubules.",
+        "rcsb_journal_abbrev": "Nat Struct Mol Biol",
+        "journal_volume": "29",
+        "page_first": "1196",
+        "page_last": "1207",
+        "year": 2022,
+        "pdbx_database_id_DOI": "10.1038/s41594-022-00863-y",
+        "pdbx_database_id_PubMed": 36510024
+      }
+    },
+    {
+      "pdb_id": "8FO2",
+      "entity_id": "8FO2_2",
+      "chain_used": "8FO2.B",
+      "domains": [
+        "ARM",
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.13,
+      "release_year": "2024",
+      "ligands": [
+        "ATP",
+        "GDP",
+        "GNP",
+        "MG"
+      ],
+      "partners": [
+        "Ras-related protein Rab-7L1"
+      ],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Tonelli, F.",
+          "Turk, M.",
+          "Prescott, A.",
+          "Alessi, D.R.",
+          "Sun, J."
+        ],
+        "title": "Rab29-dependent asymmetrical activation of leucine-rich repeat kinase 2.",
+        "rcsb_journal_abbrev": "Science",
+        "journal_volume": "382",
+        "page_first": "1404",
+        "page_last": "1411",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/science.adi9926",
+        "pdbx_database_id_PubMed": 38127736
+      }
+    },
+    {
+      "pdb_id": "8FO7",
+      "entity_id": "8FO7_1",
+      "chain_used": "8FO7.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.52,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "4K4"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Hixson, P.",
+          "Ma, W.",
+          "Sun, J."
+        ],
+        "title": "Pharmacology of LRRK2 with type I and II kinase inhibitors revealed by cryo-EM.",
+        "rcsb_journal_abbrev": "Cell Discov",
+        "journal_volume": "10",
+        "page_first": "10",
+        "page_last": "10",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41421-023-00639-8",
+        "pdbx_database_id_PubMed": 38263358
+      }
+    },
+    {
+      "pdb_id": "8FO8",
+      "entity_id": "8FO8_2",
+      "chain_used": "8FO8.D",
+      "domains": [
+        "ARM",
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.88,
+      "release_year": "2024",
+      "ligands": [
+        "ATP",
+        "GDP"
+      ],
+      "partners": [
+        "Ras-related protein Rab-7L1"
+      ],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Tonelli, F.",
+          "Turk, M.",
+          "Prescott, A.",
+          "Alessi, D.R.",
+          "Sun, J."
+        ],
+        "title": "Rab29-dependent asymmetrical activation of leucine-rich repeat kinase 2.",
+        "rcsb_journal_abbrev": "Science",
+        "journal_volume": "382",
+        "page_first": "1404",
+        "page_last": "1411",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/science.adi9926",
+        "pdbx_database_id_PubMed": 38127736
+      }
+    },
+    {
+      "pdb_id": "8FO9",
+      "entity_id": "8FO9_1",
+      "chain_used": "8FO9.F",
+      "domains": [
+        "ARM",
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.48,
+      "release_year": "2024",
+      "ligands": [
+        "ATP",
+        "GDP"
+      ],
+      "partners": [
+        "Ras-related protein Rab-7L1"
+      ],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Tonelli, F.",
+          "Turk, M.",
+          "Prescott, A.",
+          "Alessi, D.R.",
+          "Sun, J."
+        ],
+        "title": "Rab29-dependent asymmetrical activation of leucine-rich repeat kinase 2.",
+        "rcsb_journal_abbrev": "Science",
+        "journal_volume": "382",
+        "page_first": "1404",
+        "page_last": "1411",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/science.adi9926",
+        "pdbx_database_id_PubMed": 38127736
+      }
+    },
+    {
+      "pdb_id": "8SMC",
+      "entity_id": "8SMC_1",
+      "chain_used": "8SMC.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.02,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "TVT"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Tonelli, F.",
+          "Turk, M.",
+          "Prescott, A.",
+          "Alessi, D.R.",
+          "Sun, J."
+        ],
+        "title": "Rab29-dependent asymmetrical activation of leucine-rich repeat kinase 2.",
+        "rcsb_journal_abbrev": "Science",
+        "journal_volume": "382",
+        "page_first": "1404",
+        "page_last": "1411",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/science.adi9926",
+        "pdbx_database_id_PubMed": 38127736
+      }
+    },
+    {
+      "pdb_id": "8TXZ",
+      "entity_id": "8TXZ_1",
+      "chain_used": "8TXZ.A",
+      "domains": [
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1334-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.05,
+      "release_year": "2023",
+      "ligands": [
+        "A1N",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TYQ",
+      "entity_id": "8TYQ_1",
+      "chain_used": "8TYQ.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 2.99,
+      "release_year": "2023",
+      "ligands": [
+        "T3X"
+      ],
+      "partners": [
+        "Designed Ankyrin Repeats Protein E11"
+      ],
+      "mutations": "G2019S",
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZB",
+      "entity_id": "8TZB_1",
+      "chain_used": "8TZB.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.1,
+      "release_year": "2023",
+      "ligands": [
+        "T3X"
+      ],
+      "partners": [
+        "designed ankyrin repeat proteins E11"
+      ],
+      "mutations": "I2020T",
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZC",
+      "entity_id": "8TZC_1",
+      "chain_used": "8TZC.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1333-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 2.7,
+      "release_year": "2023",
+      "ligands": [
+        "GDP",
+        "A1N"
+      ],
+      "partners": [
+        "E11 DARPin"
+      ],
+      "mutations": null,
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZE",
+      "entity_id": "8TZE_1",
+      "chain_used": "8TZE.A",
+      "domains": [
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 2.9,
+      "release_year": "2023",
+      "ligands": [
+        "T3X"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZF",
+      "entity_id": "8TZF_1",
+      "chain_used": "8TZF.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.4,
+      "release_year": "2023",
+      "ligands": [
+        "GDP",
+        "T3X"
+      ],
+      "partners": [
+        "designed ankyrin repeat proteins E11"
+      ],
+      "mutations": "I2020T",
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZG",
+      "entity_id": "8TZG_1",
+      "chain_used": "8TZG.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1333-2522",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 2.7,
+      "release_year": "2023",
+      "ligands": [
+        "MG",
+        "GDP",
+        "A1N"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8TZH",
+      "entity_id": "8TZH_2",
+      "chain_used": "8TZH.B",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.9,
+      "release_year": "2023",
+      "ligands": [
+        "GDP",
+        "A1N"
+      ],
+      "partners": [
+        "E11 DARPin"
+      ],
+      "mutations": null,
+      "first_author": "Sanz Murillo, M.",
+      "citation": {
+        "rcsb_authors": [
+          "Sanz Murillo, M.",
+          "Villagran Suarez, A.",
+          "Dederer, V.",
+          "Chatterjee, D.",
+          "Alegrio Louro, J.",
+          "Knapp, S.",
+          "Mathea, S.",
+          "Leschziner, A.E."
+        ],
+        "title": "Inhibition of Parkinson's disease-related LRRK2 by type I and type II kinase inhibitors: Activity and structures.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "9",
+        "page_first": "eadk6191",
+        "page_last": "eadk6191",
+        "year": 2023,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adk6191",
+        "pdbx_database_id_PubMed": 38039358
+      }
+    },
+    {
+      "pdb_id": "8U1B",
+      "entity_id": "8U1B_1",
+      "chain_used": "8U1B.A",
+      "domains": [
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1334-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.7,
+      "release_year": "2024",
+      "ligands": [],
+      "partners": [
+        "E11 DARPin"
+      ],
+      "mutations": null,
+      "first_author": "Dederer, V.",
+      "citation": {
+        "rcsb_authors": [
+          "Dederer, V.",
+          "Sanz Murillo, M.",
+          "Karasmanis, E.P.",
+          "Hatch, K.S.",
+          "Chatterjee, D.",
+          "Preuss, F.",
+          "Abdul Azeez, K.R.",
+          "Nguyen, L.V.",
+          "Galicia, C.",
+          "Dreier, B.",
+          "Pluckthun, A.",
+          "Versees, W.",
+          "Mathea, S.",
+          "Leschziner, A.E.",
+          "Reck-Peterson, S.L.",
+          "Knapp, S."
+        ],
+        "title": "A designed ankyrin-repeat protein that targets Parkinson's disease-associated LRRK2.",
+        "rcsb_journal_abbrev": "J Biol Chem",
+        "journal_volume": "300",
+        "page_first": "107469",
+        "page_last": "107469",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1016/j.jbc.2024.107469",
+        "pdbx_database_id_PubMed": 38876305
+      }
+    },
+    {
+      "pdb_id": "8U7H",
+      "entity_id": "8U7H_1",
+      "chain_used": "8U7H.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1327-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.8,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "A0T"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Hixson, P.",
+          "Ma, W.",
+          "Sun, J."
+        ],
+        "title": "Pharmacology of LRRK2 with type I and II kinase inhibitors revealed by cryo-EM.",
+        "rcsb_journal_abbrev": "Cell Discov",
+        "journal_volume": "10",
+        "page_first": "10",
+        "page_last": "10",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41421-023-00639-8",
+        "pdbx_database_id_PubMed": 38263358
+      }
+    },
+    {
+      "pdb_id": "8U7L",
+      "entity_id": "8U7L_1",
+      "chain_used": "8U7L.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.6,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "T3X"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Hixson, P.",
+          "Ma, W.",
+          "Sun, J."
+        ],
+        "title": "Pharmacology of LRRK2 with type I and II kinase inhibitors revealed by cryo-EM.",
+        "rcsb_journal_abbrev": "Cell Discov",
+        "journal_volume": "10",
+        "page_first": "10",
+        "page_last": "10",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41421-023-00639-8",
+        "pdbx_database_id_PubMed": 38263358
+      }
+    },
+    {
+      "pdb_id": "8U8A",
+      "entity_id": "8U8A_1",
+      "chain_used": "8U8A.B",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.4,
+      "release_year": "2024",
+      "ligands": [
+        "0LI",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Hixson, P.",
+          "Ma, W.",
+          "Sun, J."
+        ],
+        "title": "Pharmacology of LRRK2 with type I and II kinase inhibitors revealed by cryo-EM.",
+        "rcsb_journal_abbrev": "Cell Discov",
+        "journal_volume": "10",
+        "page_first": "10",
+        "page_last": "10",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41421-023-00639-8",
+        "pdbx_database_id_PubMed": 38263358
+      }
+    },
+    {
+      "pdb_id": "8U8B",
+      "entity_id": "8U8B_1",
+      "chain_used": "8U8B.B",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.7,
+      "release_year": "2024",
+      "ligands": [
+        "919",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Zhu, H.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, H.",
+          "Hixson, P.",
+          "Ma, W.",
+          "Sun, J."
+        ],
+        "title": "Pharmacology of LRRK2 with type I and II kinase inhibitors revealed by cryo-EM.",
+        "rcsb_journal_abbrev": "Cell Discov",
+        "journal_volume": "10",
+        "page_first": "10",
+        "page_last": "10",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41421-023-00639-8",
+        "pdbx_database_id_PubMed": 38263358
+      }
+    },
+    {
+      "pdb_id": "8VH4",
+      "entity_id": "8VH4_1",
+      "chain_used": "8VH4.A",
+      "domains": [
+        "ARM",
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.1,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "ANP",
+        "MG",
+        "GNP"
+      ],
+      "partners": [
+        "Ras-related protein Rab-12"
+      ],
+      "mutations": null,
+      "first_author": "Li, X.",
+      "citation": {
+        "rcsb_authors": [
+          "Li, X.",
+          "Zhu, H.",
+          "Huang, B.T.",
+          "Li, X.",
+          "Kim, H.",
+          "Tan, H.",
+          "Zhang, Y.",
+          "Choi, I.",
+          "Peng, J.",
+          "Xu, P.",
+          "Sun, J.",
+          "Yue, Z."
+        ],
+        "title": "RAB12-LRRK2 complex suppresses primary ciliogenesis and regulates centrosome homeostasis in astrocytes.",
+        "rcsb_journal_abbrev": "Nat Commun",
+        "journal_volume": "15",
+        "page_first": "8434",
+        "page_last": "8434",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41467-024-52723-6",
+        "pdbx_database_id_PubMed": 39343966
+      }
+    },
+    {
+      "pdb_id": "8VH5",
+      "entity_id": "8VH5_1",
+      "chain_used": "8VH5.C",
+      "domains": [
+        "ARM",
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.0,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "ANP",
+        "MG",
+        "GNP"
+      ],
+      "partners": [
+        "Ras-related protein Rab-12"
+      ],
+      "mutations": null,
+      "first_author": "Li, X.",
+      "citation": {
+        "rcsb_authors": [
+          "Li, X.",
+          "Zhu, H.",
+          "Huang, B.T.",
+          "Li, X.",
+          "Kim, H.",
+          "Tan, H.",
+          "Zhang, Y.",
+          "Choi, I.",
+          "Peng, J.",
+          "Xu, P.",
+          "Sun, J.",
+          "Yue, Z."
+        ],
+        "title": "RAB12-LRRK2 complex suppresses primary ciliogenesis and regulates centrosome homeostasis in astrocytes.",
+        "rcsb_journal_abbrev": "Nat Commun",
+        "journal_volume": "15",
+        "page_first": "8434",
+        "page_last": "8434",
+        "year": 2024,
+        "pdbx_database_id_DOI": "10.1038/s41467-024-52723-6",
+        "pdbx_database_id_PubMed": 39343966
+      }
+    },
+    {
+      "pdb_id": "9C76",
+      "entity_id": "9C76_1",
+      "chain_used": "9C76.B",
+      "domains": [
+        "ROC"
+      ],
+      "construct_range": "1329-1516",
+      "method": "X-RAY DIFFRACTION",
+      "resolution": 2.3,
+      "release_year": "2024",
+      "ligands": [
+        "MG",
+        "IOD",
+        "A1AWR",
+        "F",
+        "BR",
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "N1342A, T1343C, P1433H, W1434Y, N1437Q, K1460A, K1463A, C1465A (Uniprot numbering)",
+      "first_author": "Zhu, L.Y.",
+      "citation": {
+        "rcsb_authors": [
+          "Zhu, L.Y.",
+          "Shokat, K.M."
+        ],
+        "title": "LRRK2 Roc domain RP (Ras-pocket) complexed to Divarasib",
+        "rcsb_journal_abbrev": "To be published",
+        "journal_volume": null,
+        "page_first": null,
+        "page_last": null,
+        "year": null,
+        "pdbx_database_id_DOI": null,
+        "pdbx_database_id_PubMed": null
+      }
+    },
+    {
+      "pdb_id": "9CHO",
+      "entity_id": "9CHO_1",
+      "chain_used": "9CHO.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "543-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 7.8,
+      "release_year": "2024",
+      "ligands": [
+        "GDP",
+        "A1N"
+      ],
+      "partners": [],
+      "mutations": "I2020T",
+      "first_author": "Chen, S.",
+      "citation": {
+        "rcsb_authors": [
+          "Chen, S.",
+          "Basiashvili, T.",
+          "Hutchings, J.",
+          "Murillo, M.S.",
+          "Suarez, A.V.",
+          "Xiong, E.",
+          "Louro, J.A.",
+          "Leschziner, A.E.",
+          "Villa, E."
+        ],
+        "title": "Cryo-electron tomography reveals the microtubule-bound form of inactive LRRK2.",
+        "rcsb_journal_abbrev": "bioRxiv",
+        "journal_volume": null,
+        "page_first": null,
+        "page_last": null,
+        "year": 2025,
+        "pdbx_database_id_DOI": "10.1101/2024.06.18.599606",
+        "pdbx_database_id_PubMed": 38948781
+      }
+    },
+    {
+      "pdb_id": "9CI3",
+      "entity_id": "9CI3_2",
+      "chain_used": "9CI3.C",
+      "domains": [
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.96,
+      "release_year": "2025",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [
+        "14-3-3 protein gamma"
+      ],
+      "mutations": "R50H variant",
+      "first_author": "Martinez Fiesco, J.A.",
+      "citation": {
+        "rcsb_authors": [
+          "Martinez Fiesco, J.A.",
+          "Beilina, A.",
+          "Alvarez de la Cruz, A.",
+          "Li, N.",
+          "Metcalfe, R.D.",
+          "Cookson, M.R.",
+          "Zhang, P."
+        ],
+        "title": "14-3-3 binding maintains the Parkinson's associated kinase LRRK2 in an inactive state.",
+        "rcsb_journal_abbrev": "Nat Commun",
+        "journal_volume": "16",
+        "page_first": "7226",
+        "page_last": "7226",
+        "year": 2025,
+        "pdbx_database_id_DOI": "10.1038/s41467-025-62337-1",
+        "pdbx_database_id_PubMed": 40764514
+      }
+    },
+    {
+      "pdb_id": "9DMI",
+      "entity_id": "9DMI_1",
+      "chain_used": "9DMI.A",
+      "domains": [
+        "ROC",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1333-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.35,
+      "release_year": "2025",
+      "ligands": [
+        "A1A7Q"
+      ],
+      "partners": [
+        "E11 DARPin"
+      ],
+      "mutations": null,
+      "first_author": "Raig, N.D.",
+      "citation": {
+        "rcsb_authors": [
+          "Raig, N.D.",
+          "Surridge, K.J.",
+          "Sanz-Murillo, M.",
+          "Dederer, V.",
+          "Kramer, A.",
+          "Schwalm, M.P.",
+          "Lattal, N.M.",
+          "Elson, L.",
+          "Chatterjee, D.",
+          "Mathea, S.",
+          "Hanke, T.",
+          "Leschziner, A.E.",
+          "Reck-Peterson, S.L.",
+          "Knapp, S."
+        ],
+        "title": "Type II kinase inhibitors that target Parkinson's disease-associated LRRK2.",
+        "rcsb_journal_abbrev": "Sci Adv",
+        "journal_volume": "11",
+        "page_first": "eadt2050",
+        "page_last": "eadt2050",
+        "year": 2025,
+        "pdbx_database_id_DOI": "10.1126/sciadv.adt2050",
+        "pdbx_database_id_PubMed": 40465731
+      }
+    },
+    {
+      "pdb_id": "9OM2",
+      "entity_id": "9OM2_1",
+      "chain_used": "9OM2.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.31,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9OXH",
+      "entity_id": "9OXH_1",
+      "chain_used": "9OXH.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.15,
+      "release_year": "2026",
+      "ligands": [
+        "MG",
+        "GDP"
+      ],
+      "partners": [
+        "DARPin G10"
+      ],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9OXI",
+      "entity_id": "9OXI_1",
+      "chain_used": "9OXI.A",
+      "domains": [
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.72,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9OYA",
+      "entity_id": "9OYA_1",
+      "chain_used": "9OYA.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.44,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "R1441C",
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9Y67",
+      "entity_id": "9Y67_1",
+      "chain_used": "9Y67.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.72,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9Y68",
+      "entity_id": "9Y68_1",
+      "chain_used": "9Y68.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.25,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": "G2019S",
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9Y7A",
+      "entity_id": "9Y7A_1",
+      "chain_used": "9Y7A.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.39,
+      "release_year": "2026",
+      "ligands": [
+        "GNP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9Y7I",
+      "entity_id": "9Y7I_1",
+      "chain_used": "9Y7I.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.73,
+      "release_year": "2026",
+      "ligands": [
+        "GNP",
+        "A1N"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YBL",
+      "entity_id": "9YBL_1",
+      "chain_used": "9YBL.B",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.44,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YBP",
+      "entity_id": "9YBP_1",
+      "chain_used": "9YBP.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.0,
+      "release_year": "2026",
+      "ligands": [],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YC8",
+      "entity_id": "9YC8_1",
+      "chain_used": "9YC8.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 4.02,
+      "release_year": "2026",
+      "ligands": [
+        "MG"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YCD",
+      "entity_id": "9YCD_1",
+      "chain_used": "9YCD.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.63,
+      "release_year": "2026",
+      "ligands": [
+        "A1N"
+      ],
+      "partners": [],
+      "mutations": "R1441C",
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YGT",
+      "entity_id": "9YGT_1",
+      "chain_used": "9YGT.A",
+      "domains": [
+        "ANK",
+        "LRR",
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.42,
+      "release_year": "2026",
+      "ligands": [
+        "GDP"
+      ],
+      "partners": [],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": null,
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    },
+    {
+      "pdb_id": "9YQK",
+      "entity_id": "9YQK_1",
+      "chain_used": "9YQK.A",
+      "domains": [
+        "ROC",
+        "COR-A",
+        "COR-B",
+        "KIN",
+        "WD40"
+      ],
+      "construct_range": "1-2527",
+      "method": "ELECTRON MICROSCOPY",
+      "resolution": 3.6,
+      "release_year": "2026",
+      "ligands": [],
+      "partners": [
+        "C12 DARPin"
+      ],
+      "mutations": null,
+      "first_author": "Villagran Suarez, A.",
+      "citation": {
+        "rcsb_authors": [
+          "Villagran Suarez, A.",
+          "Hatch, K.S.",
+          "Bodrug, T.",
+          "Gai, W.",
+          "Surridge, K.J.",
+          "Moussikhina, E.",
+          "Nguyen, K.H.V.",
+          "Sanz-Murillo, M.",
+          "Callahan, R.",
+          "Xiong, E.",
+          "Ramos, D.",
+          "Zhu, L.",
+          "Dederer, V.",
+          "Mathea, S.",
+          "Iwasa, J.",
+          "Knapp, S.",
+          "Shokat, K.M.",
+          "Reck-Peterson, S.L.",
+          "Leschziner, A.E."
+        ],
+        "title": "The structural basis for LRRK2's activation and autoinhibition.",
+        "rcsb_journal_abbrev": "Cell",
+        "journal_volume": "189",
+        "page_first": "6460",
+        "page_last": "6473.e7",
+        "year": 2026,
+        "pdbx_database_id_DOI": "10.1016/j.cell.2026.07.027",
+        "pdbx_database_id_PubMed": 42575089
+      }
+    }
+  ]
+}

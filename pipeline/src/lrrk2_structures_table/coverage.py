@@ -48,6 +48,28 @@ def find_gaps(instance: dict) -> list[dict]:
     return gaps
 
 
+def find_regions(entity: dict, accession: str) -> list[dict]:
+    """Return the regions of the construct that match one UniProt entry."""
+    regions = []
+    for alignment in entity["rcsb_polymer_entity_align"]:
+        if alignment["reference_database_accession"] == accession:
+            regions.extend(alignment["aligned_regions"])
+    return regions
+
+
+def best_chain(instances: list[dict], regions: list[dict]) -> tuple[str, set[int]]:
+    """Return the ID and visible residues of the most complete chain."""
+    best_id = ""
+    best_residues = set()
+    for instance in instances:
+        gaps = find_gaps(instance)
+        residues = resolved_residues(regions, gaps)
+        if len(residues) > len(best_residues):
+            best_id = instance["rcsb_id"]
+            best_residues = residues
+    return best_id, best_residues
+
+
 # Using above 50% of resolved residues as structural information on a given domain
 VISIBLE_CUTOFF = 0.5
 
@@ -60,3 +82,13 @@ def visible_domains(residues: set[int], domains: list[dict]) -> list[str]:
         if fraction >= VISIBLE_CUTOFF:
             names.append(domain["name"])
     return names
+
+
+def construct_range(regions: list[dict]) -> str:
+    """Return the construct boundaries as text, e.g. "1327-2527"."""
+    parts = []
+    for region in regions:
+        start = region["ref_beg_seq_id"]
+        end = start + region["length"] - 1
+        parts.append(f"{start}-{end}")
+    return ", ".join(parts)
