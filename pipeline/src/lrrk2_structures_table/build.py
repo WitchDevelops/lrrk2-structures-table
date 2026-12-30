@@ -2,6 +2,7 @@ from lrrk2_structures_table.api import fetch_entities, search_entity_ids
 
 LRRK2_UNI_PROT_ID = "Q5S007"
 
+
 def main() -> None:
     entity_ids = search_entity_ids(LRRK2_UNI_PROT_ID)
     entities = fetch_entities(entity_ids)

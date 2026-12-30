@@ -1,0 +1,14 @@
+{
+  "source": "InterPro release 111.0, accessed 2026-12-30",
+  "uniprot_accession": "Q5S007",
+  "domains": [
+    { "name": "ARM", "start": 17, "end": 649 },
+    { "name": "ANK", "start": 679, "end": 808 },
+    { "name": "LRR", "start": 940, "end": 1327 },
+    { "name": "ROC", "start": 1328, "end": 1511 },
+    { "name": "COR-A", "start": 1546, "end": 1671 },
+    { "name": "COR-B", "start": 1689, "end": 1858 },
+    { "name": "KIN", "start": 1879, "end": 2138 },
+    { "name": "WD40", "start": 2139, "end": 2496 }
+  ]
+}

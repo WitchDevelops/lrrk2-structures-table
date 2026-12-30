@@ -47,6 +47,7 @@ query ($ids: [String!]!) {
   }
 }"""
 
+
 # Get all PDB IDs for given protein (UniProt ID)
 def search_entity_ids(accession: str) -> list[str]:
     """Return IDs of all PDB entities for one UniProt accession."""
@@ -76,6 +77,7 @@ def search_entity_ids(accession: str) -> list[str]:
     identifiers = [record["identifier"] for record in data["result_set"]]
 
     return identifiers
+
 
 # Get details for a given structure (PDB ID)
 def fetch_entities(entity_ids: list[str]) -> list[dict]:
