@@ -1,10 +1,10 @@
-# What is it
+# LRRK2 structures table
 
 It's a table that gathers all experimental structures of human LRRK2 (UniProt [Q5S007](https://www.uniprot.org/uniprotkb/Q5S007)) that are deposited in the Protein Data Bank, showing which domains are visible in each structure. 
 
-A Python script queries the PDB and writes [`data/structures.json`](data/structures.json). A static React page displays it as a table. It allows sorting and filtering, as well as hiding some default columns, so that one can get a quick overview of all the available structural data in a format that suites them most.
+A Python script queries the PDB and writes [`data/structures.json`](data/structures.json). A static React page displays it as a table. It allows sorting and filtering, as well as hiding some default columns, so that one can get a quick overview of all the available structural data in a format that suits them most.
 
-Thanks to a GitHub action that runs every week, the [`data/structures.json`](data/structures.json) is always updated automatically. The date of the last PDB query is stored in the file as `retrieved`.
+Thanks to a GitHub action that runs every week (not done yet, but will land soon), the [`data/structures.json`](data/structures.json) is always updated automatically. The date of the last PDB query is stored in the file as `retrieved`.
 
 ## How it works
 
