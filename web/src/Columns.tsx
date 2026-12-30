@@ -30,6 +30,8 @@ function domainSortKey(domains: string[]) {
     return domains.map((domain) => DOMAIN_ORDER.indexOf(domain)).join("") || undefined
 }
 
+const resolutionFormat = new Intl.NumberFormat("en", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
+
 export const columns = columnHelper.columns([
     columnHelper.accessor("pdb_id", { header: "PDB ID" }),
     columnHelper.accessor("entity_id", { header: "Entity ID" }),
@@ -59,6 +61,10 @@ export const columns = columnHelper.columns([
         enableSorting: true,
         sortFn: "basic",
         sortUndefined: "last",
+        cell: ({ getValue }) => {
+            const resolution = getValue()
+            return resolution === undefined ? "" : resolutionFormat.format(resolution)
+        },
     }),
     columnHelper.accessor("release_year", {
         header: "Year",
