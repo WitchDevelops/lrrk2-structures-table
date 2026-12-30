@@ -1,10 +1,15 @@
 import { StrictMode } from "react"
 import { createRoot } from "react-dom/client"
+import { ThemeProvider } from "@/components/theme-provider.tsx"
+import { TooltipProvider } from "@/components/ui/tooltip"
 
 import "./index.css"
 import App from "./App.tsx"
-import { ThemeProvider } from "@/components/theme-provider.tsx"
-import { TooltipProvider } from "@/components/ui/tooltip"
+import "./print.css"
+import { setupPrintLayout } from "./printLayout"
+
+// Needed to know whether the table fits in the portrait mode or landscape and switches between them automatically, to make the content fit
+setupPrintLayout()
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>

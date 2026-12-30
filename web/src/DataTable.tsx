@@ -26,11 +26,12 @@ type DataTableProps = {
 
 const SORT_ICONS = { asc: ArrowUp, desc: ArrowDown }
 const LEFT_ALIGNED = ["domains", "citation"]
+const WRAP_IN_PRINT = ["ligands", "partners", "mutations", "citation"]
 
 function columnClasses(columnId: string) {
-    if (columnId === "pdb_id") return "sticky left-0 z-10 bg-inherit text-center"
     if (columnId === "pdb_id") return "sticky left-0 z-10 bg-inherit text-center shadow-[inset_-1px_0_0_var(--border)]"
-    return LEFT_ALIGNED.includes(columnId) ? "text-left" : "text-center"
+    const align = LEFT_ALIGNED.includes(columnId) ? "text-left" : "text-center"
+    return WRAP_IN_PRINT.includes(columnId) ? `${align} printing:min-w-24 printing:whitespace-normal` : align
 }
 
 export function DataTable({ data, retrieved }: DataTableProps) {
@@ -53,7 +54,7 @@ export function DataTable({ data, retrieved }: DataTableProps) {
             />
 
             <div className="flex flex-col gap-3">
-                <div className="min-w-max ml-auto">
+                <div className="min-w-max ml-auto printing:hidden">
                     <DropdownMenu>
                         <DropdownMenuTrigger render={<Button variant="outline" />}>
                             Select columns
@@ -102,7 +103,7 @@ export function DataTable({ data, retrieved }: DataTableProps) {
                                                         render={<Button variant="ghost" onClick={header.column.getToggleSortingHandler()} className={header.column.id === "domains" ? "-ml-2.5" : undefined} />}
                                                     >
                                                         <table.FlexRender header={header} />
-                                                        <SortIcon aria-hidden="true" />
+                                                        <SortIcon aria-hidden="true" className="printing:hidden" />
                                                     </TooltipTrigger>
                                                     <TooltipContent>Shift+click to sort by several columns</TooltipContent>
                                                 </Tooltip>
