@@ -33,7 +33,13 @@ function domainSortKey(domains: string[]) {
 const resolutionFormat = new Intl.NumberFormat("en", { minimumFractionDigits: 1, maximumFractionDigits: 1 })
 
 export const columns = columnHelper.columns([
-    columnHelper.accessor("pdb_id", { header: "PDB ID" }),
+    columnHelper.accessor("pdb_id", {
+        header: "PDB ID", cell: ({ getValue }) => (
+            <a href={`https://www.rcsb.org/structure/${getValue()}`} target="_blank" className="hover:underline underline-offset-2">
+                {getValue()}
+            </a>
+        ),
+    }),
     columnHelper.accessor("entity_id", { header: "Entity ID" }),
     columnHelper.accessor("chain_used", { header: "Chain used" }),
     columnHelper.accessor((row) => domainSortKey(row.domains), {
