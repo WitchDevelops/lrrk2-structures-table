@@ -1,5 +1,7 @@
 import { useTable } from "@tanstack/react-table"
 
+import { ArrowDown, ArrowUp, ArrowUpDown } from "lucide-react"
+
 import {
     Table,
     TableBody,
@@ -18,7 +20,12 @@ type DataTableProps = {
     data: Structure[]
 }
 
-const SORT_ICONS = { asc: "↑", desc: "↓" }
+const SORT_ICONS = { asc: ArrowUp, desc: ArrowDown }
+const LEFT_ALIGNED = ["domains", "citation"]
+
+function alignment(columnId: string) {
+    return LEFT_ALIGNED.includes(columnId) ? "text-left" : "text-center"
+}
 
 export function DataTable({ data }: DataTableProps) {
 
@@ -31,44 +38,48 @@ export function DataTable({ data }: DataTableProps) {
     })
 
     return (
-        <>  <div className="max-w-m">
-            <DropdownMenu>
-                <DropdownMenuTrigger render={<Button variant="outline" />}>
-                    Columns
-                </DropdownMenuTrigger>
-                <DropdownMenuContent align="end">
-                    {table
-                        .getAllColumns()
-                        .filter((column) => column.getCanHide())
-                        .map((column) => (
-                            <DropdownMenuCheckboxItem
-                                key={column.id}
-                                checked={column.getIsVisible()}
-                                onCheckedChange={(value) => column.toggleVisibility(value)}
-                            >
-                                {String(column.columnDef.header)}
-                            </DropdownMenuCheckboxItem>
-                        ))}
-                </DropdownMenuContent>
-            </DropdownMenu>
-        </div>
+        <>
+            <div className="min-w-max">
+                <DropdownMenu>
+                    <DropdownMenuTrigger render={<Button variant="outline" />}>
+                        Columns
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent align="end" className="w-max">
+                        {table
+                            .getAllColumns()
+                            .filter((column) => column.getCanHide())
+                            .map((column) => (
+                                <DropdownMenuCheckboxItem
+                                    key={column.id}
+                                    checked={column.getIsVisible()}
+                                    onCheckedChange={(value) => column.toggleVisibility(value)}
+                                >
+                                    {String(column.columnDef.header)}
+                                </DropdownMenuCheckboxItem>
+                            ))}
+                    </DropdownMenuContent>
+                </DropdownMenu>
+            </div>
 
             <Table>
-                <TableHeader>
+                <TableHeader className="bg-muted">
                     {table.getHeaderGroups().map((headerGroup) => (
                         <TableRow key={headerGroup.id}>
                             {headerGroup.headers.map((header) => {
                                 const sorted = header.column.getIsSorted() // false, "asc" or "desc"
+                                const SortIcon = sorted ? SORT_ICONS[sorted] : ArrowUpDown
+
                                 return (
                                     <TableHead
                                         key={header.id}
                                         scope="col"
+                                        className={alignment(header.column.id)}
                                         aria-sort={sorted ? (sorted === "asc" ? "ascending" : "descending") : undefined}
                                     >
                                         {header.column.getCanSort() ? (
-                                            <Button variant="ghost" onClick={header.column.getToggleSortingHandler()}>
+                                            <Button variant="ghost" onClick={header.column.getToggleSortingHandler()} className={header.column.id === "domains" ? "-ml-2.5" : undefined}>
                                                 <table.FlexRender header={header} />
-                                                <span aria-hidden="true">{sorted ? SORT_ICONS[sorted] : "↕"}</span>
+                                                <SortIcon aria-hidden="true" />
                                             </Button>
                                         ) : (
                                             <table.FlexRender header={header} />
@@ -84,7 +95,7 @@ export function DataTable({ data }: DataTableProps) {
                         table.getRowModel().rows.map((row) => (
                             <TableRow key={row.id}>
                                 {row.getVisibleCells().map((cell) => (
-                                    <TableCell key={cell.id}>
+                                    <TableCell key={cell.id} className={alignment(cell.column.id)}>
                                         <table.FlexRender cell={cell} />
                                     </TableCell>
                                 ))}

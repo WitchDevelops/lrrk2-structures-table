@@ -14,6 +14,17 @@ const METHOD_LABELS: Record<string, string> = {
 
 const DOMAIN_ORDER = ["ARM", "ANK", "LRR", "ROC", "COR-A", "COR-B", "KIN", "WD40"]
 
+const DOMAIN_COLORS: Record<string, string> = {
+    ARM: "bg-sky-900",
+    ANK: "bg-blue-700",
+    LRR: "bg-sky-700",
+    ROC: "bg-teal-700",
+    "COR-A": "bg-green-700",
+    "COR-B": "bg-green-700",
+    KIN: "bg-[#976e02]",
+    WD40: "bg-orange-700",
+}
+
 function domainSortKey(domains: string[]) {
     // no visible domains gives "", which becomes undefined so it can be sorted last
     return domains.map((domain) => DOMAIN_ORDER.indexOf(domain)).join("") || undefined
@@ -26,7 +37,15 @@ export const columns = columnHelper.columns([
     columnHelper.accessor((row) => domainSortKey(row.domains), {
         id: "domains",
         header: "Visible domains",
-        cell: ({ row }) => row.original.domains.join(", "),
+        cell: ({ row }) => (
+            <div className="flex gap-1">
+                {row.original.domains.map((domain) => (
+                    <span key={domain} className={`rounded px-1.5 py-0.5 text-xs font-medium text-white ${DOMAIN_COLORS[domain]}`}>
+                        {domain}
+                    </span>
+                ))}
+            </div>
+        ),
         enableSorting: true,
         sortFn: "basic",
         sortUndefined: "last",
@@ -48,7 +67,10 @@ export const columns = columnHelper.columns([
     }),
     columnHelper.accessor("ligands", { header: "Ligands", cell: ({ getValue }) => getValue().join(", ") }),
     columnHelper.accessor("partners", { header: "Partners", cell: ({ getValue }) => getValue().join(", ") }),
-    columnHelper.accessor("mutations", { header: "Mutations" }),
+    columnHelper.accessor("mutations", {
+        header: "Mutations",
+        cell: ({ getValue }) => <div className="max-w-48 whitespace-normal">{getValue()}</div>,
+    }),
     columnHelper.accessor("first_author", { header: "First author" }),
     columnHelper.accessor("citation", {
         header: "Reference",
