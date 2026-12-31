@@ -1,6 +1,6 @@
 import { createColumnHelper } from "@tanstack/react-table"
 
-import table from "../../data/structures.json"
+import table from "../../../../data/structures.json"
 import type { DataTableFeatures } from "./DataTableFeatures"
 
 export type Structure = (typeof table.rows)[number]

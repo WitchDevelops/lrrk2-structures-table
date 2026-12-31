@@ -14,10 +14,10 @@ import {
 
 import { columns, type Structure } from "./Columns"
 import { features } from "./DataTableFeatures"
-import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuTrigger } from "./components/ui/dropdown-menu"
+import { DropdownMenu, DropdownMenuCheckboxItem, DropdownMenuContent, DropdownMenuTrigger } from "../ui/dropdown-menu"
 import { Button } from "@/components/ui/button"
 import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip"
-import { DomainMap } from "./DomainMap"
+import { DomainMap } from "../DomainMap/DomainMap"
 
 type DataTableProps = {
     data: Structure[]

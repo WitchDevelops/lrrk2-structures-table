@@ -1,5 +1,5 @@
-import config from "../../config/domains.json"
-import { DOMAIN_COLORS } from "./Columns"
+import config from "../../../../config/domains.json"
+import { DOMAIN_COLORS } from "../StructuresTable/Columns"
 
 const PROTEIN_LENGTH = 2527
 

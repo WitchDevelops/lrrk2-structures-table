@@ -6,7 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip"
 import "./index.css"
 import App from "./App.tsx"
 import "./print.css"
-import { setupPrintLayout } from "./printLayout"
+import { setupPrintLayout } from "./utils/printLayout.ts"
 
 // Needed to know whether the table fits in the portrait mode or landscape and switches between them automatically, to make the content fit
 setupPrintLayout()
