@@ -13,6 +13,10 @@ Thanks to a GitHub action that runs every week (not done yet, but will land soon
 - **Visible domains:** a domain is listed when at least 50% of its residues are resolved.
 - **Several copies of a chain:** the copy with the most resolved residues is used, and is named in the table.
 
+## See it live
+
+Deployed to https://witchdevelops.github.io/lrrk2-structures-table/
+
 ## Domain boundaries
 
 | Domain | Residues | InterPro entry |
@@ -70,3 +74,8 @@ The code is released under the [MIT licence](LICENSE). The data keep the terms o
 - **PDB**, through [RCSB PDB](https://www.rcsb.org): [CC0 1.0](https://www.wwpdb.org/about/usage-policies). Please cite the authors of the structures you use; the references are in the table. Berman HM, et al. The Protein Data Bank. Nucleic Acids Res 2000;28:235-242. [doi:10.1093/nar/28.1.235](https://doi.org/10.1093/nar/28.1.235)
 - **InterPro**: [CC0 1.0](https://interpro-documentation.readthedocs.io/en/latest/license.html). Blum M, et al. Nucleic Acids Res 2025;53(D1):D444-D456. [doi:10.1093/nar/gkae1082](https://doi.org/10.1093/nar/gkae1082)
 - **UniProt**, for the reference sequence numbering: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Tools that were helpful
+
+- https://data.rcsb.org/graphiql/index.html for testing queries
+- https://realfavicongenerator.net/ for generating favicon
