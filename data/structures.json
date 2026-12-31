@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-30",
+  "retrieved": "2026-12-31",
   "domain_source": "InterPro release 111.0, accessed 2026-12-30",
   "rows": [
     {
@@ -14,8 +14,8 @@
       "resolution": 2.0,
       "release_year": "2008",
       "ligands": [
-        "MG",
-        "GDP"
+        "GDP",
+        "MG"
       ],
       "partners": [],
       "mutations": null,
@@ -86,8 +86,8 @@
       "resolution": 1.327,
       "release_year": "2017",
       "ligands": [
-        "CL",
-        "CA"
+        "CA",
+        "CL"
       ],
       "partners": [
         "14-3-3 protein sigma"
@@ -123,9 +123,9 @@
       "resolution": 1.459,
       "release_year": "2017",
       "ligands": [
-        "CA",
+        "NA",
         "CL",
-        "NA"
+        "CA"
       ],
       "partners": [
         "14-3-3 protein sigma"
@@ -237,8 +237,8 @@
       "resolution": 1.95,
       "release_year": "2020",
       "ligands": [
-        "MG",
-        "GDP"
+        "GDP",
+        "MG"
       ],
       "partners": [],
       "mutations": null,
@@ -276,8 +276,8 @@
       "resolution": 1.6,
       "release_year": "2020",
       "ligands": [
-        "MG",
-        "GDP"
+        "GDP",
+        "MG"
       ],
       "partners": [],
       "mutations": "K1460A, K1463A",
@@ -589,8 +589,8 @@
       "resolution": 1.968,
       "release_year": "2021",
       "ligands": [
-        "MG",
-        "GDP"
+        "GDP",
+        "MG"
       ],
       "partners": [],
       "mutations": "R1398H, K1460A, K1463A",
@@ -624,7 +624,7 @@
     {
       "pdb_id": "6XR4",
       "entity_id": "6XR4_1",
-      "chain_used": "6XR4.A",
+      "chain_used": "6XR4.B",
       "domains": [
         "ROC",
         "COR-A",
@@ -725,8 +725,8 @@
       "resolution": 3.7,
       "release_year": "2021",
       "ligands": [
-        "ATP",
-        "GDP"
+        "GDP",
+        "ATP"
       ],
       "partners": [],
       "mutations": null,
@@ -770,8 +770,8 @@
       "resolution": 3.8,
       "release_year": "2021",
       "ligands": [
-        "ATP",
-        "GDP"
+        "GDP",
+        "ATP"
       ],
       "partners": [],
       "mutations": "G2019S variant",
@@ -933,10 +933,10 @@
       "resolution": 4.13,
       "release_year": "2024",
       "ligands": [
-        "ATP",
-        "GDP",
+        "MG",
         "GNP",
-        "MG"
+        "GDP",
+        "ATP"
       ],
       "partners": [
         "Ras-related protein Rab-7L1"
@@ -978,8 +978,8 @@
       "resolution": 3.52,
       "release_year": "2024",
       "ligands": [
-        "GDP",
-        "4K4"
+        "4K4",
+        "GDP"
       ],
       "partners": [],
       "mutations": null,
@@ -1004,7 +1004,7 @@
     {
       "pdb_id": "8FO8",
       "entity_id": "8FO8_2",
-      "chain_used": "8FO8.D",
+      "chain_used": "8FO8.C",
       "domains": [
         "ARM",
         "ANK",
@@ -1020,8 +1020,8 @@
       "resolution": 3.88,
       "release_year": "2024",
       "ligands": [
-        "ATP",
-        "GDP"
+        "GDP",
+        "ATP"
       ],
       "partners": [
         "Ras-related protein Rab-7L1"
@@ -1066,8 +1066,8 @@
       "resolution": 3.48,
       "release_year": "2024",
       "ligands": [
-        "ATP",
-        "GDP"
+        "GDP",
+        "ATP"
       ],
       "partners": [
         "Ras-related protein Rab-7L1"
@@ -1149,8 +1149,8 @@
       "resolution": 3.05,
       "release_year": "2023",
       "ligands": [
-        "A1N",
-        "GDP"
+        "GDP",
+        "A1N"
       ],
       "partners": [],
       "mutations": null,
@@ -1280,8 +1280,8 @@
       "resolution": 2.7,
       "release_year": "2023",
       "ligands": [
-        "GDP",
-        "A1N"
+        "A1N",
+        "GDP"
       ],
       "partners": [
         "E11 DARPin"
@@ -1367,8 +1367,8 @@
       "resolution": 3.4,
       "release_year": "2023",
       "ligands": [
-        "GDP",
-        "T3X"
+        "T3X",
+        "GDP"
       ],
       "partners": [
         "designed ankyrin repeat proteins E11"
@@ -1412,8 +1412,8 @@
       "resolution": 2.7,
       "release_year": "2023",
       "ligands": [
-        "MG",
         "GDP",
+        "MG",
         "A1N"
       ],
       "partners": [],
@@ -1576,7 +1576,7 @@
     {
       "pdb_id": "8U7L",
       "entity_id": "8U7L_1",
-      "chain_used": "8U7L.A",
+      "chain_used": "8U7L.B",
       "domains": [
         "ANK",
         "LRR",
@@ -1715,10 +1715,10 @@
       "resolution": 4.1,
       "release_year": "2024",
       "ligands": [
-        "GDP",
-        "ANP",
+        "GNP",
         "MG",
-        "GNP"
+        "ANP",
+        "GDP"
       ],
       "partners": [
         "Ras-related protein Rab-12"
@@ -1769,10 +1769,10 @@
       "resolution": 4.0,
       "release_year": "2024",
       "ligands": [
-        "GDP",
-        "ANP",
+        "GNP",
         "MG",
-        "GNP"
+        "ANP",
+        "GDP"
       ],
       "partners": [
         "Ras-related protein Rab-12"
@@ -1816,12 +1816,12 @@
       "resolution": 2.3,
       "release_year": "2024",
       "ligands": [
-        "MG",
-        "IOD",
-        "A1AWR",
-        "F",
+        "GDP",
         "BR",
-        "GDP"
+        "MG",
+        "F",
+        "A1AWR",
+        "IOD"
       ],
       "partners": [],
       "mutations": "N1342A, T1343C, P1433H, W1434Y, N1437Q, K1460A, K1463A, C1465A (Uniprot numbering)",
@@ -1859,8 +1859,8 @@
       "resolution": 7.8,
       "release_year": "2024",
       "ligands": [
-        "GDP",
-        "A1N"
+        "A1N",
+        "GDP"
       ],
       "partners": [],
       "mutations": "I2020T",
@@ -2053,8 +2053,8 @@
       "resolution": 3.15,
       "release_year": "2026",
       "ligands": [
-        "MG",
-        "GDP"
+        "GDP",
+        "MG"
       ],
       "partners": [
         "DARPin G10"
@@ -2381,8 +2381,8 @@
       "resolution": 3.73,
       "release_year": "2026",
       "ligands": [
-        "GNP",
-        "A1N"
+        "A1N",
+        "GNP"
       ],
       "partners": [],
       "mutations": null,
