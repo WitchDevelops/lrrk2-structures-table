@@ -1,3 +1,5 @@
+[![License: MIT](https://img.shields.io/github/license/WitchDevelops/lrrk2-structures-table)](LICENSE)
+
 # LRRK2 structures table
 
 It's a table that gathers all experimental structures of human LRRK2 (UniProt [Q5S007](https://www.uniprot.org/uniprotkb/Q5S007)) that are deposited in the Protein Data Bank, showing which domains are visible in each structure. 
