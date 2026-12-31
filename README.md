@@ -1,5 +1,5 @@
 [![License: MIT](https://img.shields.io/github/license/WitchDevelops/lrrk2-structures-table)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25832434.svg)](https://doi.org/10.5281/zenodo.25832434)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25832433.svg)](https://doi.org/10.5281/zenodo.25832433)
 
 # LRRK2 structures table
 
