@@ -9,6 +9,8 @@ authors:
     orcid: "https://orcid.org/0000-0003-4145-5194"
 version: 1.0.0
 license: MIT
+doi: 10.5281/zenodo.25832433
+date-released: "2026-12-31"
 repository-code: "https://github.com/WitchDevelops/lrrk2-structures-table"
 url: "https://witchdevelops.github.io/lrrk2-structures-table/"
 keywords:
