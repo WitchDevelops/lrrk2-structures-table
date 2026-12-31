@@ -4,14 +4,14 @@ It's a table that gathers all experimental structures of human LRRK2 (UniProt [Q
 
 A Python script queries the PDB and writes [`data/structures.json`](data/structures.json). A static React page displays it as a table. It allows sorting and filtering, as well as hiding some default columns, so that one can get a quick overview of all the available structural data in a format that suits them most.
 
-Thanks to a GitHub action that runs every week (not done yet, but will land soon), the [`data/structures.json`](data/structures.json) is always updated automatically. The date of the last PDB query is stored in the file as `retrieved`.
+Thanks to a GitHub action that runs every Wednesday (about 6 hours after PDB makes a new release), the [`data/structures.json`](data/structures.json) is always updated automatically. The date of the last PDB query is stored in the file as `retrieved`.
 
 ## How it works
 
 - **Finding structures:** the RCSB Search API returns every PDB entity mapped to Q5S007. The table has one row per entity, so an entry with several LRRK2 constructs has several rows.
 - **Construct:** the UniProt residue range covered by the crystallised or imaged protein, whether or not it is resolved.
 - **Visible domains:** a domain is listed when at least 50% of its residues are resolved.
-- **Several copies of a chain:** the copy with the most resolved residues is used, and is named in the table.
+- **Several copies of a chain:** the copy with the most resolved residues is used, and is named in the table. If copies are equally complete, the first one by chain ID is used.
 
 ## See it live
 
@@ -77,5 +77,7 @@ The code is released under the [MIT licence](LICENSE). The data keep the terms o
 
 ## Tools that were helpful
 
+- https://www.ebi.ac.uk/training/events/how-fetch-data-protein-data-bank-using-pdbe-api/ as a quick course on the PDBe API (this project uses the RCSB PDB APIs)
+- https://search.rcsb.org/ for the documentation of the Search API
 - https://data.rcsb.org/graphiql/index.html for testing queries
 - https://realfavicongenerator.net/ for generating favicon

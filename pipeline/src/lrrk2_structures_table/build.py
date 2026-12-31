@@ -1,5 +1,5 @@
 import json
-from datetime import date
+from datetime import UTC, datetime
 from pathlib import Path
 
 from lrrk2_structures_table.api import fetch_entities, search_entity_ids
@@ -35,19 +35,26 @@ def build_row(entity: dict, domains: list[dict], lrrk2_entity_ids: list[str]) ->
 
     regions = find_regions(entity, LRRK2_UNI_PROT_ID)
 
+    # the PDB returns chains in varying order, so sort them to get the same result on every run
+    instances = sorted(
+        entity["polymer_entity_instances"], key=lambda instance: instance["rcsb_id"]
+    )
+
     # best_chain returns two values, so we unpack them into two names
-    chain_id, residues = best_chain(entity["polymer_entity_instances"], regions)
+    chain_id, residues = best_chain(instances, regions)
 
     # structures without ligands have None here, and "or []" turns that into an empty list
     nonpolymers = entry["nonpolymer_entities"] or []
 
-    ligands = [item["pdbx_entity_nonpoly"]["comp_id"] for item in nonpolymers]
+    ligands = sorted([item["pdbx_entity_nonpoly"]["comp_id"] for item in nonpolymers])
 
-    partners = [
-        other["rcsb_polymer_entity"]["pdbx_description"]
-        for other in entry["polymer_entities"]
-        if other["rcsb_id"] not in lrrk2_entity_ids
-    ]
+    partners = sorted(
+        [
+            other["rcsb_polymer_entity"]["pdbx_description"]
+            for other in entry["polymer_entities"]
+            if other["rcsb_id"] not in lrrk2_entity_ids
+        ]
+    )
 
     mutations = entity["rcsb_polymer_entity"]["pdbx_mutation"]
 
@@ -77,14 +84,22 @@ def main() -> None:
     rows = [build_row(entity, domains, entity_ids) for entity in entities]
     rows.sort(key=lambda row: row["entity_id"])
 
+    old_table = json.loads((DATA_DIR / "structures.json").read_text(encoding="utf-8"))
+    old_count = len(old_table["rows"])
+
+    if len(rows) < old_count:
+        raise RuntimeError(f"Got {len(rows)} rows, but the old file has {old_count}")
+
     table = {
-        "retrieved": date.today().isoformat(),
+        "retrieved": datetime.now(UTC).isoformat(timespec="minutes"),
         "domain_source": config["source"],
         "rows": rows,
     }
-    
+
     DATA_DIR.mkdir(exist_ok=True)  # create data/ if it isn't there yet
-    text = json.dumps(table, indent=2, ensure_ascii=False)  # keep letters like ü readable
+    text = json.dumps(
+        table, indent=2, ensure_ascii=False
+    )  # keep letters like ü readable
     (DATA_DIR / "structures.json").write_text(text, encoding="utf-8")
 
 

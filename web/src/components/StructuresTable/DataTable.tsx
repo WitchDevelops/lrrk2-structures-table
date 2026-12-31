@@ -80,7 +80,7 @@ export function DataTable({ data, retrieved }: DataTableProps) {
                     <TableCaption className="mt-0 mb-4 text-left leading-normal">
                         <span className="block sticky left-0 block max-w-[min(56rem,calc(100vw-3rem))]">
                             <strong className="text-foreground">Table 1.</strong>{" "}
-                            Experimental structures of human LRRK2 (UniProt Q5S007). PDB accessed on {retrieved}. Each row is one LRRK2 entity of a PDB entry. A domain is listed as visible if at least 50% of its residues are resolved. If an entry contains several copies of the entity, the chain with the most resolved residues was used.
+                            Experimental structures of human LRRK2 (UniProt Q5S007). PDB accessed on {retrieved.slice(0, 16).replace("T", " ")}. Each row is one LRRK2 entity of a PDB entry. A domain is listed as visible if at least 50% of its residues are resolved. If an entry contains several copies of the entity, the chain with the most resolved residues was used.
                         </span>
                     </TableCaption>
                     <TableHeader className="bg-muted">
