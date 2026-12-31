@@ -15,14 +15,14 @@ const METHOD_LABELS: Record<string, string> = {
 const DOMAIN_ORDER = ["ARM", "ANK", "LRR", "ROC", "COR-A", "COR-B", "KIN", "WD40"]
 
 export const DOMAIN_COLORS: Record<string, string> = {
-    ARM: "bg-sky-900",
-    ANK: "bg-blue-700",
-    LRR: "bg-sky-700",
-    ROC: "bg-teal-700",
-    "COR-A": "bg-green-700",
-    "COR-B": "bg-green-700",
-    KIN: "bg-[#976e02]",
-    WD40: "bg-orange-700",
+    ARM: "bg-[#212745]",
+    ANK: "bg-[#4e67c8]",
+    LRR: "bg-[#007dbc]",
+    ROC: "bg-[#478500]",
+    "COR-A": "bg-[#00875f]",
+    "COR-B": "bg-[#00875f]",
+    KIN: "bg-[#c75300]",
+    WD40: "bg-[#dc2a1c]",
 }
 
 function domainSortKey(domains: string[]) {
