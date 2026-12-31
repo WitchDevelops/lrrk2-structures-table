@@ -1,19 +1,39 @@
 name: Refresh PDB data
 
 on:
-  workflow_dispatch:
+    schedule:
+        - cron: "15 6 * * 3"
+    workflow_dispatch:
 
 permissions:
-  contents: read
+    contents: write
+    actions: write
 
 jobs:
-  refresh:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: pipeline
-    steps:
-      - uses: actions/checkout@v7
-      - uses: astral-sh/setup-uv@v10.4.2
-      - run: uv run python -m lrrk2_structures_table.build
-      - run: git diff --stat
+    refresh:
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: pipeline
+        steps:
+            - name: Check out the repo
+              uses: actions/checkout@v7
+
+            - name: Install uv
+              uses: astral-sh/setup-uv@v10.4.2
+
+            - name: Fetch data from the PDB
+              run: uv run python -m lrrk2_structures_table.build
+
+            - name: Commit the new data
+              run: |
+                  git config user.name "github-actions[bot]"
+                  git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+                  git add ../data/structures.json
+                  git commit -m "chore: refresh PDB data"
+                  git push
+
+            - name: Deploy the page
+              run: gh workflow run deploy.yaml
+              env:
+                  GH_TOKEN: ${{ github.token }}
