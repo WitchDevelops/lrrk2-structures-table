@@ -1,7 +1,7 @@
 [project]
 name = "lrrk2-structures-table"
-version = "0.1.0"
-description = "Add your description here"
+version = "1.0.0"
+description = "All experimental structures of human LRRK2 (UniProt Q5S007) in the Protein Data Bank, with the visible domains, construct range, method, resolution, ligands, binding partners, mutations and citation of each one."
 authors = [{ name = "Dominika Wojewska" }]
 requires-python = ">=3.12"
 dependencies = ["httpx>=0.29.0"]
