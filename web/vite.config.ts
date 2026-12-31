@@ -6,6 +6,7 @@ import { defineConfig } from "vite"
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react(), tailwindcss()],
+  base: "/lrrk2-structures-table/",
   resolve: {
     alias: {
       "@": resolve(import.meta.dirname, "./src"),
