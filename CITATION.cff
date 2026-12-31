@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software and find it helpful, please cite as below."
+type: software
+title: LRRK2 structures table
+abstract: "All experimental structures of human LRRK2 (UniProt Q5S007) in the Protein Data Bank, with the visible domains, construct range, method, resolution, ligands, binding partners, mutations and citation of each one."
+authors:
+  - family-names: Wojewska
+    given-names: Dominika Natalia
+    orcid: "https://orcid.org/0000-0003-4145-5194"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/WitchDevelops/lrrk2-structures-table"
+url: "https://witchdevelops.github.io/lrrk2-structures-table/"
+keywords:
+  - LRRK2
+  - Parkinson's disease
+  - PDB
+  - protein structure
+  - cryo-EM
+  - X-ray crystallography
+  - bioinformatics
